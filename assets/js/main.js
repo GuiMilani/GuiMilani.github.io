@@ -29,7 +29,7 @@ function headerShadow() {
 
 /* ----- TYPING EFFECT ----- */
   var typingEffect = new Typed(".typedText", {
-    strings : ["Hello, I'm Guilherme.", "Full Stack Developer.", "Creative Programming.", "Computer Science Student.", "Machine Learning Researcher.", "Culturally Engaged.", "Welcome to my portfolio."],
+    strings : ["Hello, I'm Guilherme.", "Full Stack Developer.","DevOps.", "Creative Programming.", "Cyber Security Student.", "Machine Learning Researcher.", "Culturally Engaged.", "Welcome to my portfolio."],
     loop : true,
     typeSpeed : 55,
     backSpeed : 25,

@@ -510,6 +510,10 @@ h3{
 	align-self: center;
 	cursor: pointer;
 }
+#random-art canvas{
+	max-width: 100%;
+	height: auto !important;
+}
 .random-art-box p{
 	text-align: center;
 	color: var(--text-color-second);
